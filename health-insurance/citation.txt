@@ -1,0 +1,35 @@
+﻿医保公众态度与政府宣传数据库｜引用、数据来源与致谢
+
+检索版发布于2026年12月12日。示例访问日期请按实际使用日替换。引用D组或使用完整135条态度索引时，请同时引用整库和前期专题。方法示例仅按实际分析选择和修改。引用政策结论时请另引官方文件或页面。
+
+网站整库
+杜思娴. 医保公众态度与政府宣传数据库（2009—2026年检索版）[数据集]. 2026年12月12日发布. 2026年12月12日访问. https://naturedu.github.io/health-insurance/
+
+Du S. 医保公众态度与政府宣传数据库 [Database of Public Attitudes and Government Communication on Health Insurance]. 2009–2026 search edition [dataset]. Published December 12, 2026. Accessed December 12, 2026. https://naturedu.github.io/health-insurance/
+
+前期 DRG/DIP 专题
+Du S. 中国DRGs/DIP医保支付方式改革社交媒体态度数据库2026 [数据集]. 版本1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25120725
+
+Du S. Social media perspectives on DRGs and DIP health insurance payment reform in China, 2026 edition [dataset]. Version 1.0.0. Zenodo. Published December 12, 2026. doi:10.5281/zenodo.25120725
+
+致谢示例
+感谢杜思娴整理并公开《医保公众态度与政府宣传数据库》，为本研究提供资料。本文的分析、解释与结论由作者独立负责。
+
+We thank Sixian Du for compiling and sharing the Database of Public Attitudes and Government Communication on Health Insurance. The authors are responsible for the analyses, interpretations, and conclusions presented here.
+
+数据来源示例 · 使用全部135条态度选例
+本研究使用杜思娴编制的《医保公众态度与政府宣传数据库》（2009—2026年检索版）。我们分析公众态度索引中的135条匿名释义，含V2EX和小宇宙讨论选例87条、政府网站选登的网友意见5条，以及前期DRG/DIP专题中的微博30条和小红书13条。分析单位为索引条目，同一编号只计一次。样本按研究目的选取，不能用于估计人群支持率。
+
+We used the 2009–2026 search edition of the Database of Public Attitudes and Government Communication on Health Insurance compiled by Sixian Du. We analyzed 135 anonymized paraphrases in the public attitudes index, including 87 selections from V2EX and Xiaoyuzhou, 5 comments selected for publication on government websites, and 30 Weibo and 13 Xiaohongshu entries from the earlier DRG/DIP dataset. The unit of analysis was an indexed entry. We counted each identifier once. The purposive sample does not support population estimates of policy approval.
+
+数据来源示例 · 仅使用扩展汇总表
+本研究使用《医保公众态度与政府宣传数据库》（2009—2026年检索版）的公开分组统计。该表汇总了2009年1月1日至2026年12月12日期间来自6个平台和网站的3,714条日期完整材料。我们使用按年份、平台与材料类型分组的计数，未使用个人账号或逐帖原文。
+
+We used grouped counts from the 2009–2026 search edition of the Database of Public Attitudes and Government Communication on Health Insurance. The tables summarize 3,714 items with complete dates from 6 platforms and websites between January 1, 2009, and December 12, 2026. We used counts grouped by year, platform, and item type without accessing account identifiers or the text of individual posts.
+
+专题署名与修改说明
+D组释义源自 Sixian Du 的《中国DRGs/DIP医保支付方式改革社交媒体态度数据库2026》（v1.0.0，Zenodo，https://doi.org/10.5281/zenodo.25120725），© 2026 Sixian Du，按 CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）使用。网站将原E编号改为D编号并重排字段，保留原释义。
+
+The D series uses paraphrases from Sixian Du, Social media perspectives on DRGs and DIP health insurance payment reform in China, 2026 edition (v1.0.0, Zenodo, https://doi.org/10.5281/zenodo.25120725). © 2026 Sixian Du. Licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The database changed the E identifiers to D identifiers and rearranged fields without changing the paraphrases.
+
+作者使用本人数据时，保留数据引用，省略自我致谢。前期专题的许可不适用于整库或第三方原始内容。再次改编时请另注明修改。来源对照见 sources.csv、platform_sources.csv 和 government_sources.csv。

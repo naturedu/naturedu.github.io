@@ -36,3 +36,9 @@ weibo_channels.csv 为发帖渠道统计。媒体署名且有政策转述线索�
 建议引用为 杜思娴. 医保公众态度与政府宣传数据库，2009—2026 年检索版，2026 年 12 月 12 日. https://naturedu.github.io/health-insurance/
 
 D 组由 Du, Sixian 的 [中国 DRGs/DIP 医保支付方式改革社交媒体态度数据库 2026，v1.0.0](https://doi.org/10.5281/zenodo.25120725) 整理。按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 使用，调整了检索编号和字段顺序，保留释义与证据说明。引用该组请同时注明原资料 DOI。该 DOI 只对应前期资料。政府文件、媒体和平台内容的权利归原权利人。请勿尝试重识别发言者。
+
+## 来源与引用工具
+
+[中英文引用、致谢与来源](https://naturedu.github.io/health-insurance/cite.html) ｜ [下载引文与来源包](https://naturedu.github.io/health-insurance/citation.zip) ｜ [平台明细](platform_sources.csv) ｜ [政府网页](government_sources.csv)
+
+引用网站请写明实际访问日。使用 D 组、完整 481 条检索表或完整 135 条态度索引时，同时引用前期专题。引述具体政策请列出原件。引文工具作为单独附件发布，原始公开数据包未作改动。
