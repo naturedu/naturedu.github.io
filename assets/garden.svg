@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 248 160" fill="none">
+  <defs>
+    <rect id="petal" x="-12" y="-41" width="24" height="42" rx="12"/>
+    <path id="spark" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+    <path id="dots" d="M0 0h.1M8 0h.1M16 0h.1"/>
+  </defs>
+  <g stroke="#008D71" stroke-width="4" stroke-linecap="round">
+    <path d="M103 152Q105 94 94 49M103 152Q114 124 141 104"/>
+  </g>
+  <path fill="#00BC91" d="M104 140C59 141 28 116 26 76C67 75 103 97 104 140Z"/>
+  <path fill="#00896E" d="M26 76C40 99 77 125 104 140C58 141 28 115 26 76Z"/>
+  <path fill="#00BF95" d="M124 119C120 83 150 48 180 41C181 75 164 111 124 119Z"/>
+  <path fill="#00896E" d="M124 119Q166 84 180 41C181 75 164 111 124 119Z"/>
+  <path fill="#2854FF" d="M102 153C77 122 34 101 4 129Q33 161 102 153Z"/>
+  <path fill="#173DD7" d="M4 129Q47 124 102 153Q33 161 4 129Z"/>
+  <g transform="translate(94 47)" fill="#FF493D">
+    <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(45)"/>
+    <use xlink:href="#petal" transform="rotate(90)"/><use xlink:href="#petal" transform="rotate(135)"/>
+    <use xlink:href="#petal" transform="rotate(180)"/><use xlink:href="#petal" transform="rotate(225)"/>
+    <use xlink:href="#petal" transform="rotate(270)"/><use xlink:href="#petal" transform="rotate(315)"/>
+    <circle r="14" fill="#FFCA18"/>
+  </g>
+  <path fill="#FFB800" d="M129 154V136a13 13 0 0 1 26 0v18Z"/>
+  <path fill="#588AFF" d="M162 154V111a13 13 0 0 1 26 0v43Z"/>
+  <path fill="#204DFF" d="M195 154V83a13 13 0 0 1 26 0v71Z"/>
+  <g transform="translate(200 125)" stroke="white" stroke-width="3" stroke-linecap="round">
+    <use xlink:href="#dots"/><use xlink:href="#dots" y="8"/><use xlink:href="#dots" y="16"/>
+  </g>
+  <path stroke="#1545F0" stroke-width="10" stroke-linecap="round" d="M201 16v26M188 29h26"/>
+  <circle cx="32" cy="39" r="13" fill="#FFBC00"/>
+  <use xlink:href="#spark" x="146" y="27" fill="#00AE8A"/>
+  <use xlink:href="#spark" x="236" y="101" fill="#FF5B32"/>
+  <circle cx="228" cy="55" r="4" fill="#FFB000"/>
+  <circle cx="10" cy="92" r="4" fill="#3367FF"/>
+</svg>
