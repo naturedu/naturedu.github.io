@@ -3,6 +3,20 @@
   const $ = (s) => document.querySelector(s);
   let lang = 'en', expanded = true, topic = 'all', paperLanguage = 'all';
   const papers = [...document.querySelectorAll('.paper')];
+  const yearFilter = $('#paper-year');
+  const years = [...new Set(papers.map(p => p.dataset.year))].sort().reverse();
+  years.forEach(year => yearFilter.add(new Option(year, year)));
+  const requestedYear = new URLSearchParams(location.search).get('year');
+  if (years.includes(requestedYear)) yearFilter.value = requestedYear;
+  yearFilter.hidden = false;
+  yearFilter.addEventListener('change', () => {
+    filterPapers();
+    if (location.protocol === 'file:') return;
+    const url = new URL(location.href);
+    if (yearFilter.value) url.searchParams.set('year', yearFilter.value);
+    else url.searchParams.delete('year');
+    history.replaceState(history.state, '', url);
+  });
   const toast = (message) => { $('#toast').textContent = message; $('#toast').classList.add('visible'); clearTimeout(window.toastTimer); window.toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 2600); };
   function applyLanguage(next) {
     lang = next;
@@ -12,19 +26,28 @@
     $('#language-toggle').setAttribute('aria-label', lang === 'en' ? 'Switch to Chinese' : 'Switch to English');
     $('#paper-search').placeholder = lang === 'en' ? 'Search articles or methods…' : '搜索论文、期刊或研究方法…';
     $('#paper-search').setAttribute('aria-label', lang === 'en' ? 'Search articles or methods' : '搜索论文、期刊或研究方法');
+    yearFilter.setAttribute('aria-label', lang === 'en' ? 'Publication year' : '发表年份');
     $('#copy-email').setAttribute('aria-label', lang === 'en' ? 'Copy email address' : '复制邮箱地址');
     try { localStorage.setItem('sd-language', lang); } catch (_) {}
     filterPapers();
   }
   function filterPapers() {
     const query = $('#paper-search').value.toLowerCase().trim();
-    const matches = papers.filter(p => (topic === 'all' || p.dataset.topic === topic) && (paperLanguage === 'all' || p.dataset.language === paperLanguage) && (!query || p.dataset.search.includes(query)));
-    const limit = expanded || query || topic !== 'all' || paperLanguage !== 'all' ? Infinity : 3;
+    const year = yearFilter.value;
+    const matches = papers.filter(p =>
+      (!year || p.dataset.year === year) &&
+      (topic === 'all' || p.dataset.topic === topic) &&
+      (paperLanguage === 'all' || p.dataset.language === paperLanguage) &&
+      (!query || p.dataset.search.includes(query))
+    );
+    const filtered = Boolean(year || query) || topic !== 'all' || paperLanguage !== 'all';
+    const limit = expanded || filtered ? Infinity : 3;
     papers.forEach(p => { p.hidden = !matches.includes(p) || matches.indexOf(p) >= limit; });
     $('#no-results').hidden = matches.length > 0;
-    $('#show-all').hidden = Boolean(query) || topic !== 'all' || paperLanguage !== 'all';
+    $('#show-all').hidden = filtered;
     $('#show-all').innerHTML = (expanded ? (lang === 'en' ? 'Collapse publication list' : '收起论文列表') : (lang === 'en' ? `View all ${papers.length} publications` : `查看全部${papers.length}篇论文`)) + '<span>' + (expanded ? '↑' : '↓') + '</span>';
-    $('#result-count').textContent = lang === 'en' ? `${matches.length} publications match your filters.` : `找到${matches.length}篇匹配论文。`;
+    $('#result-count').textContent = lang === 'en' ? `${matches.length} publication${matches.length === 1 ? '' : 's'}` : `共 ${matches.length} 篇`;
+    $('#result-count').classList.toggle('sr-only', !filtered);
   }
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; }
